@@ -43,7 +43,7 @@ On a mixed broadleaf linear stretch (1 m CHM, 3x3 median filter), FETR detected 
 
 
 
-*https://github.com/JoysonEstibeiro/FETR-Treetop-Detection/blob/main/media/broadleaf\_mix\_area.mp4*
+[*https://github.com/JoysonEstibeiro/FETR-Treetop-Detection/blob/main/media/broadleaf\_mix\_area.mp4*](https://github.com/JoysonEstibeiro/FETR-Treetop-Detection/blob/main/media/broadleaf_mix_area.mp4)
 
 \---
 
@@ -53,7 +53,7 @@ FETR works particularly well here. Conifer peaks are narrow and often span only 
 
 
 
-*https://github.com/JoysonEstibeiro/FETR-Treetop-Detection/blob/main/media/conifer\_area\_comparison.mp4*
+[*https://github.com/JoysonEstibeiro/FETR-Treetop-Detection/blob/main/media/conifer\_area\_comparison.mp4*](https://github.com/JoysonEstibeiro/FETR-Treetop-Detection/blob/main/media/conifer_area_comparison.mp4)
 
 \---
 
@@ -63,7 +63,7 @@ Tall open-crowned trees with multiple peaks in a smoothed CHM cause FETR to dete
 
 
 
-*https://github.com/JoysonEstibeiro/FETR-Treetop-Detection/blob/main/media/tall\_tree\_false\_positives.png*
+[*https://github.com/JoysonEstibeiro/FETR-Treetop-Detection/blob/main/media/tall\_tree\_false\_positives.png*](https://github.com/JoysonEstibeiro/FETR-Treetop-Detection/blob/main/media/tall_tree_false_positives.png)
 
 \---
 
