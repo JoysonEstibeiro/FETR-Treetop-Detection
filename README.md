@@ -37,6 +37,22 @@ FETR is derived from the GTR algorithm's existing slicing machinery. As GTR hori
 
 \---
 
+#### **Quick Start**
+
+Requirements: R with packages terra, sf, dplyr, data.table, future, future.apply, crayon, stringr
+
+Steps:
+
+Clone or download this repository
+Place your CHM raster (GeoTIFF) in a known location. CHM should be produced from DSM - DTM
+Open scripts/FETR_And_GTR_Script.R
+Update the user-defined parameters at the top of the script: file paths, CRS, detection thresholds, and dedup distances
+Run the script. It sources the two dependency files (TREETOPS_Functions.R and FETR_GTR_Detection.R) automatically
+Two GeoJSON files are exported: one for FETR treetops and one for GTR treetops
+Load the outputs in QGIS or R to compare which method suits your vegetation
+
+\---
+
 #### **Example 1: Mixed Broadleaf Linear Stretch**
 
 On a mixed broadleaf linear stretch (1 m CHM, 3x3 median filter), FETR detected 75% of visually confirmed trees with zero false positives vs GTR's 50%. The white circles in the 3D point cloud highlight two trees GTR missed because they were smaller peaks next to a dominant neighbour.
