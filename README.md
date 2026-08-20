@@ -41,9 +41,7 @@ FETR is derived from the GTR algorithm's existing slicing machinery. As GTR hori
 
 On a mixed broadleaf linear stretch (1 m CHM, 3x3 median filter), FETR detected 75% of visually confirmed trees with zero false positives vs GTR's 50%. The white circles in the 3D point cloud highlight two trees GTR missed because they were smaller peaks next to a dominant neighbour.
 
-
-
-[*https://github.com/JoysonEstibeiro/FETR-Treetop-Detection/blob/main/media/broadleaf\_mix\_area.mp4*](https://github.com/JoysonEstibeiro/FETR-Treetop-Detection/blob/main/media/broadleaf_mix_area.mp4)
+https://github.com/user-attachments/assets/6ab91c6f-bce9-4423-be9b-030a98749f28
 
 \---
 
@@ -51,9 +49,7 @@ On a mixed broadleaf linear stretch (1 m CHM, 3x3 median filter), FETR detected 
 
 FETR works particularly well here. Conifer peaks are narrow and often span only 1–2 height slices in the smoothed CHM, making them too brief to pass GTR's three-layer stability check.
 
-
-
-[*https://github.com/JoysonEstibeiro/FETR-Treetop-Detection/blob/main/media/conifer\_area\_comparison.mp4*](https://github.com/JoysonEstibeiro/FETR-Treetop-Detection/blob/main/media/conifer_area_comparison.mp4)
+https://github.com/user-attachments/assets/9963b384-f120-4a0f-b0e4-ff515d72edfc
 
 \---
 
@@ -61,9 +57,7 @@ FETR works particularly well here. Conifer peaks are narrow and often span only 
 
 Tall open-crowned trees with multiple peaks in a smoothed CHM cause FETR to detect false treetops within a single crown. For example, Ash trees, which are common across Ireland and increasingly affected by dieback, develop open, skeletal branching that creates these false peaks.
 
-
-
-[*https://github.com/JoysonEstibeiro/FETR-Treetop-Detection/blob/main/media/tall\_tree\_false\_positives.png*](https://github.com/JoysonEstibeiro/FETR-Treetop-Detection/blob/main/media/tall_tree_false_positives.png)
+![False positives example](media/tall_tree_false_positives.png)
 
 \---
 
