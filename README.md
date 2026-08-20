@@ -71,7 +71,7 @@ https://github.com/user-attachments/assets/9963b384-f120-4a0f-b0e4-ff515d72edfc
 
 #### **Example 3: Tall Open-Branched Trees - FETR False Positives**
 
-Tall open-crowned trees with multiple peaks in a smoothed CHM cause FETR to detect false treetops within a single crown. For example, Ash trees, which are common across Ireland and increasingly affected by dieback, develop open, skeletal branching that creates these false peaks.
+Tall open-crowned trees with multiple peaks in a smoothed CHM cause FETR to detect false treetops within a single crown. For example, Ash trees, which are common across Ireland and increasingly affected by dieback, develop open, skeletal branching that creates these false peaks. Red markers in the image below shows open/branched trees with false positives.
 
 ![False positives example](media/tall_tree_false_positives.png)
 
